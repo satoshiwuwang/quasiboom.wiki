@@ -3,7 +3,8 @@ By Satoshi Wuwang
 
 ***************************
 
-_a) Summary_
+_a) Summary_   
+
 _b) Decentralised Quasi Boom_
 _c) Smart Social Book_
 _d) Smart Groupism_
