@@ -25,10 +25,10 @@ After 2008 financial crisis the economic situation around the world is too much 
 
 How to solve this “ever growing slump”?   
 
-Three great modern day economic brilliance given three simple and very efficient ways to deal this kind of situation, and most importantly implementing their ideas through state-of-art decentralised application (Dapps), will be great boon for semi skilled and unskilled society, currently most of them are in extreme volatile condition due to unpredictable financial and job market situation.
+Three great modern day economic brilliance given three simple and very efficient ways to deal this kind of situation, and most importantly implementing their ideas through state-of-art decentralized application (Dapps), will be great boon for semi skilled and unskilled society, currently most of them are in extreme volatile condition due to unpredictable financial and job market situation.
 
 John Maynard Keynes:   
-_Better way of living standard can be achieved through “abolishing slump” and keeping us permanently in a “quasi boom”.   
+Better way of living standard can be achieved through “abolishing slump” and keeping us permanently in a “quasi boom”.   
 
 F.A. Hayek:   
 Decentralised information is best way for “prompt usage of local knowledge”, which can solve all kind of economic issues.   
@@ -46,7 +46,7 @@ In 21st century the most important issue is “how we are going to increase the 
 Solution to such kind of ever growing JOB MARKET CHAOS AND ECONOMIC SLUMP is, creating new kind of money based on “Decentralized Information + Individual Equilibrium + Dapps”, and connecting the new kind of monetary system with existing central banking fiat currency system, which will create new kind of opportunity for 99% population, because …   
 
 1)	Information based money with limited supply is free from inflation   
-2)	Access to massive information will provide new kind of intrinsic for new kind of monetary system_   
+2)	Access to massive information will provide new kind of intrinsic for new kind of monetary system   
 3)	Pre-compiled consumption based productivity will reduce the wastage and eradicate middle man and most importantly, the verified information itself will connect consumer and producer   
 4)	The information based new kind of money is nothing but a “Smart IOU”, so the person who generates the “Smart IOU”, can use that in retail market for various goods and services, and transaction information’s are in  “Dapps Public Ledger”   
 5)	Limited money supply and connected information will lead us to “connected consumerism”, which will sustain the “productized citizen’s” local economy and provides opportunity for each one according to market fundamentals   
